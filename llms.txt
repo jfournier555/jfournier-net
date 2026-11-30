@@ -44,7 +44,7 @@
 ## Tools (free, in the browser, no signup, no data leaves the page)
 
 - [PoC Evaluation Scorecard](https://jfournier.net/tools/poc-scorecard/): eight weighted criteria that score whether a proof of concept is worth running, with framework support (MEDDPICC, BANT, Challenger, SPIN, Sandler, Solution Selling), recommendations, and a copyable AI follow-up prompt.
-- [CSM Renewal Scorecard](https://jfournier.net/tools/renewal-scorecard/): champion dependency, value realized, and technical health, scored to a renew-and-expand / at-risk / churn-risk verdict, with framework support and a copyable AI follow-up prompt.
+- [Renewal Scorecard](https://jfournier.net/tools/renewal-scorecard/): champion dependency, value realized, and technical health, scored to a renew-and-expand / at-risk / churn-risk verdict, with framework support and a copyable AI follow-up prompt.
 - [Competitive Displacement Scorer](https://jfournier.net/tools/displacement-scorer/): eight weighted criteria that score whether an incumbent can actually be displaced, with framework support, recommendations, and a copyable AI follow-up prompt.
 - [Expansion Readiness Scorer](https://jfournier.net/tools/expansion-scorer/): eight weighted criteria that score whether an existing account is ready to expand, with framework support, recommendations, and a copyable AI follow-up prompt.
 

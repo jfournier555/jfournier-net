@@ -1,4 +1,4 @@
-/* CSM Renewal Scorecard: scoring logic (v2).
+/* Renewal Scorecard: scoring logic (v2).
    Pure functions at the top (testable in node); DOM wiring below.
    Worst section governs the verdict. Section D (framework lens) appears
    when a framework is selected and counts as a fourth section. */

@@ -93,7 +93,7 @@ Four red flags, any one of which overrides the score to "Walk away.": no success
 
 Thesis: an evaluation without defined success criteria is a science project. Qualification is the job, not the obstacle.
 
-### CSM Renewal Scorecard: https://jfournier.net/tools/renewal-scorecard/
+### Renewal Scorecard: https://jfournier.net/tools/renewal-scorecard/
 
 Section A, Champion dependency: five yes/no questions where Yes means single-person dependency: the champion introduced the team, runs training, handles invoices and renewals, is the first call on issues, attends the QBRs. Dependency is yes/5. Bands: 0–20% survive a departure; 21–50% some risk; 51–80% high risk, widen relationships now; 81–100% crisis mode.
 
