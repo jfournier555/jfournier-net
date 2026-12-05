@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Belay — Post-sales AI, with a human in the loop | Justin Fournier</title>
+<meta name="description" content="Belay is a free, open-source post-sales AI harness. 28 specialist agents draft renewals, expansions, and QBRs into a human approval queue. Local-first, nothing goes out without you. Pilot program now open: 5 testers, 30 days.">
+<link rel="canonical" href="https://jfournier.net/belay/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="jfournier.net">
+<meta property="og:title" content="Belay — Post-sales AI, with a human in the loop">
+<meta property="og:description" content="28 specialist agents draft renewals, expansions, and QBRs into a human approval queue. Local-first, free and open source. Pilot program now open.">
+<meta property="og:url" content="https://jfournier.net/belay/">
+<meta property="og:image" content="https://jfournier.net/belay/belay-banner.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Belay — Post-sales AI, with a human in the loop">
+<meta name="twitter:description" content="28 specialist agents draft renewals, expansions, and QBRs into a human approval queue. Local-first, free and open source. Pilot program now open.">
+<meta name="twitter:image" content="https://jfournier.net/belay/belay-banner.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Belay",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Windows, macOS, Linux",
+  "softwareVersion": "0.20.0",
+  "license": "https://github.com/jfournier555/belay/blob/main/LICENSE",
+  "isAccessibleForFree": true,
+  "description": "Open-source post-sales AI harness. 28 specialist agents draft renewals, expansions, QBRs, and more into a human approval queue. Local-first, MCP server mode, free and open source.",
+  "author": {"@type": "Person", "name": "Justin Fournier", "url": "https://jfournier.net/"},
+  "codeRepository": "https://github.com/jfournier555/belay",
+  "url": "https://jfournier.net/belay/"
+}
+</script>
+<link rel="stylesheet" href="/tools/scorecards.css">
+<link rel="stylesheet" href="/belay/belay.css">
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <a class="brand" href="/"><b>jf</b>ournier.net</a>
+    <a href="/">Back to jfournier.net →</a>
+  </div>
+
+  <header class="tool-head">
+    <div class="kicker">Belay</div>
+    <h1>Post-sales, handled.</h1>
+    <p class="lede">Belay runs on your machine side-by-side as you work. Approve the drafts in the evening. Post sales just do their post sale thing.</p>
+  </header>
+
+  <div class="pilot">
+    <h2>Pilot program: 5 testers, 30 days.</h2>
+    <p>Run Belay on your live book for 30 days and tell me what breaks. <strong>Free, local-first, no account.</strong> I am looking for five post-sales people, CSMs, CSEs, TAMs, AMs, renewal managers, anyone who owns a book after the sale.</p>
+    <div class="actions">
+      <a class="btn" href="mailto:JFournier555@gmail.com?subject=Belay%20pilot">Email me to join the pilot →</a>
+      <a class="btn" href="https://github.com/jfournier555/belay" target="_blank" rel="noopener">See it on GitHub →</a>
+    </div>
+  </div>
+
+  <section class="tool-sec">
+    <div class="sec-label">What it does</div>
+    <h2 class="sec-title">28 agents. One job each.</h2>
+    <p class="sec-sub">Each agent does one piece of post-sales work and hands you a draft. Nothing is sent, filed, or posted without your approval.</p>
+    <div class="agent-groups">
+      <div class="agent-group">
+        <h3>Renewals</h3>
+        <p><strong>Renewal desk, risk watcher, churn post-mortem, trust repair, churn-save plan.</strong> The renewal case, the risk flags, and the save plan when an account wobbles.</p>
+      </div>
+      <div class="agent-group">
+        <h3>Growth</h3>
+        <p><strong>Expansion spotter, value finder, advocate finder, competitive defense.</strong> Where the next dollar is, who will say it out loud, and how to hold the account against a competitor.</p>
+      </div>
+      <div class="agent-group">
+        <h3>Prep</h3>
+        <p><strong>QBR builder, EBR prep, briefer, onboarding guide.</strong> The meeting, built from your actual data, before you walk in.</p>
+      </div>
+      <div class="agent-group">
+        <h3>Day to day</h3>
+        <p><strong>Inbox triage, portfolio digest, call recap, case triage, escalation manager, handoff.</strong> The inbox, the week, and the call, summarized and sorted.</p>
+      </div>
+      <div class="agent-group">
+        <h3>Health</h3>
+        <p><strong>Customer health review, health-drop diagnosis, at-risk report, adoption gaps.</strong> What changed, why it changed, and which accounts need you first.</p>
+      </div>
+      <div class="agent-group">
+        <h3>People</h3>
+        <p><strong>Stakeholder mapper, champion change, voice of customer, scout, Ask Belay.</strong> Who matters, who left, what customers are actually saying, and answers from your own data.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="tool-sec">
+    <div class="sec-label">How it works</div>
+    <h2 class="sec-title">Drafts in. Approval out.</h2>
+    <figure class="diagram">
+      <img src="/belay/belay-diagram.png" alt="Belay architecture: router, 28 specialist agents, 10 connectors, proof checklist, approval queue, LLM router" width="1200" height="960">
+      <figcaption>v0.20.0 · 28 agents · 10 connectors</figcaption>
+    </figure>
+    <div class="steps">
+      <div class="step">
+        <span class="step-num">01</span>
+        <div>
+          <h3>It reads your book.</h3>
+          <p>Salesforce, Gmail, Slack, Gong, HubSpot, Zoom, Zendesk, Linear, Google Calendar, and CSV. Read-only until you say otherwise.</p>
+        </div>
+      </div>
+      <div class="step">
+        <span class="step-num">02</span>
+        <div>
+          <h3>An agent drafts the work.</h3>
+          <p>The renewal plan, the expansion case, the QBR, the save plan. One agent, one job, one draft.</p>
+        </div>
+      </div>
+      <div class="step">
+        <span class="step-num">03</span>
+        <div>
+          <h3>Every draft shows its work.</h3>
+          <p>Source links on every claim and a proof checklist on every draft. No made-up numbers, no invented usage.</p>
+        </div>
+      </div>
+      <div class="step">
+        <span class="step-num">04</span>
+        <div>
+          <h3>You approve it in the evening.</h3>
+          <p>Nothing goes out without you. Approve, edit, or reject from the queue.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="tool-sec">
+    <div class="sec-label">Why it is built this way</div>
+    <h2 class="sec-title">Local first. Human in the loop.</h2>
+    <ul class="trust">
+      <li><strong>Runs on your machine.</strong> Ollama local by default, no API cost, no data leaves unless you choose a cloud model.</li>
+      <li><strong>Nothing ships without approval.</strong> Every draft waits in a queue. State-changing writes execute once, on approval, and only once.</li>
+      <li><strong>Free and open source.</strong> MIT license, on GitHub. No account, no email, no card.</li>
+      <li><strong>Mac, Windows, and Linux.</strong> One-file binaries, plus an updater that verifies every release before it installs.</li>
+      <li><strong>Listed in the HOL Guard MCP catalog</strong> as an MCP server, with read-only tools inherited and state-changing tools under review.</li>
+    </ul>
+  </section>
+
+  <div class="download">
+    <div class="actions">
+      <a class="btn" href="https://github.com/jfournier555/belay/releases/tag/v0.20.0" target="_blank" rel="noopener">Download v0.20.0 →</a>
+      <a class="btn" href="https://github.com/jfournier555/belay" target="_blank" rel="noopener">GitHub →</a>
+    </div>
+    <div class="note">v0.20.0 · 1,274 tests passing · 28 agents · 10 connectors</div>
+  </div>
+
+  <footer>
+    <div class="foot">
+      <div>
+        <div class="f-brand">Justin Fournier</div>
+        <div class="f-sub">LAS VEGAS, NV</div>
+      </div>
+      <a class="f-mail" href="mailto:JFournier555@gmail.com">JFournier555@gmail.com</a>
+    </div>
+  </footer>
+</div>
+</body>
+</html>
