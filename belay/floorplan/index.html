@@ -2,13 +2,13 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" data-floorplan-policy="export" content="default-src 'none'; script-src 'sha256-VQAazbg2lXWKoW8xPt8O8zSVocQeZX/Szpp8Lmtp+ag=' 'sha256-K6Vd100NMsb0fHWeDWD2QvGghMAmPBb/60hT7/fxwE8=' 'sha256-sHRavX8jzZFpChWH43ftvhn9cjPHgzACkJNnIFRiFtQ=' 'sha256-IfS/IIqZEa0lfLH9jIyb/tpL7k+kYeRKoWbYQytT/mM=' 'sha256-QIyOfqV22GkJC6MG8xkAAKhZMFXuZV1vmjD63El7g5A=' 'sha256-YMXveKtIy2D+0qPXEtyLSMAXJFBCv3E50kKER5D3fzw=' 'sha256-5muL6VVInvOnOjiIiuf0cXPkVICfWDeDj1LB5zNcc0o=' 'sha256-KtpJJWOPefQOsHdZNIJJY38uXqHhN2WggcpVSMCYdT4=' 'sha256-eUqwbdADogzBVDZcndzuM2n/OoMmGCIV9I3+aL0mbVM=' 'sha256-VRa3c4PXqz+0GMkWCn8MVhg1YUwh7ddL3HciHR0/BeI=' 'sha256-FXFbi5KXd48CO6OG27DvrtTT2BJhHZvN8zf1xhyrpaA=' 'sha256-elEo7SD+taxsqvkU2GPkEm8RT2P19nZ0W1Ht9IyVwYU=' 'sha256-FZGRqiO2KKsFLjxXJBm1rfW+clEyxZGMZbKIIkT0tj4=' 'sha256-icVrmlrVxqo9CCYBt3mda7xNovlWazI5U8DlnpQmV0Q=' 'sha256-zHXpc0ZmuYOfNFup2auSZYzHwHLlDGk1yHhDbc2gOQU=' 'sha256-4SPJ5zzPpncLiXTH65LGES47uBpjYWdA+iSJoiu9AWw='; style-src 'unsafe-inline'; img-src data:; font-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" data-floorplan-policy="export" content="default-src 'none'; script-src 'sha256-SIEkqyztZz+7r07wKInnPwaVP76GdMcor2ZUspmvV5w=' 'sha256-K6Vd100NMsb0fHWeDWD2QvGghMAmPBb/60hT7/fxwE8=' 'sha256-sHRavX8jzZFpChWH43ftvhn9cjPHgzACkJNnIFRiFtQ=' 'sha256-IfS/IIqZEa0lfLH9jIyb/tpL7k+kYeRKoWbYQytT/mM=' 'sha256-QIyOfqV22GkJC6MG8xkAAKhZMFXuZV1vmjD63El7g5A=' 'sha256-YMXveKtIy2D+0qPXEtyLSMAXJFBCv3E50kKER5D3fzw=' 'sha256-5muL6VVInvOnOjiIiuf0cXPkVICfWDeDj1LB5zNcc0o=' 'sha256-KtpJJWOPefQOsHdZNIJJY38uXqHhN2WggcpVSMCYdT4=' 'sha256-eUqwbdADogzBVDZcndzuM2n/OoMmGCIV9I3+aL0mbVM=' 'sha256-VRa3c4PXqz+0GMkWCn8MVhg1YUwh7ddL3HciHR0/BeI=' 'sha256-FXFbi5KXd48CO6OG27DvrtTT2BJhHZvN8zf1xhyrpaA=' 'sha256-elEo7SD+taxsqvkU2GPkEm8RT2P19nZ0W1Ht9IyVwYU=' 'sha256-FZGRqiO2KKsFLjxXJBm1rfW+clEyxZGMZbKIIkT0tj4=' 'sha256-icVrmlrVxqo9CCYBt3mda7xNovlWazI5U8DlnpQmV0Q=' 'sha256-zHXpc0ZmuYOfNFup2auSZYzHwHLlDGk1yHhDbc2gOQU=' 'sha256-4SPJ5zzPpncLiXTH65LGES47uBpjYWdA+iSJoiu9AWw='; style-src 'unsafe-inline'; img-src data:; font-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>
 /* Theme: runs before anything is drawn so the page never flashes the wrong colours. "auto" follows the device. */
 (() => {
   const KEY = 'floorplan-theme', root = document.documentElement, mq = matchMedia('(prefers-color-scheme: light)');
-  let mem = 'auto';
+  let mem = 'dark';
   const valid = (v) => v === 'auto' || v === 'light' || v === 'dark';
   const get = () => { try { const v = localStorage.getItem(KEY); if (valid(v)) return v; } catch (e) {} return mem; };
   const apply = () => {
@@ -37,11 +37,11 @@
 :root {
   --sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
   --mono: "JetBrains Mono", ui-monospace, "Cascadia Code", "SF Mono", Consolas, monospace;
-  --bg: #0f0f0f; --bg-rgb: 15, 15, 15; --grid: #1f1f1f;
+  --bg: #0b0c0e; --bg-rgb: 11, 12, 14; --grid: #1f1f1f;
   --ink: 255, 255, 255; /* the colour the page tints with: white on dark, black on light */
-  --surface: #191919; --surface-hover: #1e1e1e; --raise: #232323; --raise-2: #2b2b2b;
+  --surface: #121316; --surface-hover: #1e1e1e; --raise: #232323; --raise-2: #2b2b2b;
   --elev: rgba(26, 26, 26, .86); --hair: rgba(var(--ink), .06); --hair-2: rgba(var(--ink), .1);
-  --text: #ececec; --text-2: #b4b4b4; --text-3: #8b8b8b; --text-4: #5c5c5c;
+  --text: #ededef; --text-2: #c0c2c9; --text-3: #8b8b8b; --text-4: #5c5c5c;
   --recent: #4ade80; --on-recent-text: #0b1f12;
   --on: #ececec; --on-hover: #fff; --on-text: #0f0f0f; /* solid buttons, badges and dots */
   --on-sev-text: #0f0f0f; /* text on a red or amber chip */
@@ -58,7 +58,7 @@
   --ease: cubic-bezier(.16, 1, .3, 1); --ease-io: cubic-bezier(.65, 0, .35, 1);
   --shadow-card: 0 1px 0 rgba(var(--ink), .035) inset, 0 12px 32px -20px rgba(0, 0, 0, .95);
   --shadow-float: 0 0 0 1px rgba(var(--ink), .05), 0 24px 64px -24px rgba(0, 0, 0, .9);
-  --k-import: #6e6e6e; --k-http: #7aa7ff; --k-call: #b49cff; --k-rpc: #8f9bff; --k-event: #f19ac7; --k-queue: #f0c36b; --k-data: #63d2b8; --k-config: #6b7280; --k-contains: #4a4a4a;
+  --k-import: #6e6e6e; --k-http: #5b9dff; --k-call: #b49cff; --k-rpc: #8f9bff; --k-event: #f19ac7; --k-queue: #f0c36b; --k-data: #63d2b8; --k-config: #6b7280; --k-contains: #4a4a4a;
   --n-ui: #7cc4ff; --n-service: #b49cff; --n-worker: #f0c36b; --n-library: #6fd7a8; --n-feature: #8fb4ff; --n-data: #63d2b8; --n-config: #a3a3a3;
   --n-test: #f19ac7; --n-script: #f5a66b; --n-infra: #f28b8b; --n-external: #e3a6f0; --n-misc: #8b8b8b; --n-dir: #a3a3a3; --n-file: #a3a3a3;
   --n-module: #a3a3a3; --n-symbol: #c7b8ff; --n-route: #7aa7ff; --n-connector: #8b8b8b;
@@ -190,11 +190,11 @@ body.in-flow #context { opacity: 0; }
 svg.lod-low .foot .meta { visibility: hidden; }
 .title.mono { font-family: var(--mono); font-size: 13px; font-weight: 500; }
 .meta { font-size: 11.5px; color: var(--text-3); white-space: nowrap; font-variant-numeric: tabular-nums; background: rgba(var(--ink), .05); border-radius: 999px; padding: 2px 8px; }
-.desc { color: var(--text-2); font-size: 13px; line-height: 19px; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: var(--lines, 2); overflow: hidden; max-height: calc(var(--lines, 2) * 19px); }
+.desc { color: var(--text-2); font-size: 14px; line-height: 20px; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: var(--lines, 2); overflow: hidden; max-height: calc(var(--lines, 2) * 20px); }
 .desc[style*="--lines:1"] { -webkit-line-clamp: 1; } .desc[style*="--lines:2"] { -webkit-line-clamp: 2; } .desc[style*="--lines:3"] { -webkit-line-clamp: 3; }
 .desc.empty { color: var(--text-4); }
 .method { font-family: var(--mono); font-size: 10.5px; font-weight: 600; padding: 3px 8px; border-radius: 8px; color: var(--m); background: color-mix(in srgb, var(--m) 14%, transparent); letter-spacing: .02em; flex: none; }
-.rpath { font-family: var(--mono); font-size: 12px; color: var(--text-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+.rpath { font-family: var(--mono); font-size: 13px; color: var(--text-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
 .card.external { background: transparent; box-shadow: inset 0 0 0 1.5px rgba(var(--ink), .1); }
 .node:hover .card.external { background: rgba(var(--ink), .03); }
 .card.dir { background: var(--dir-bg); box-shadow: inset 0 0 0 1px rgba(var(--ink), .05); }
@@ -212,7 +212,7 @@ svg.lod-low .rw { font-size: 18px; padding: 6px 12px; }
 .card.has-note .title::after { content: ""; display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: var(--sev-medium); margin-left: 8px; vertical-align: middle; }
 .card.connector { flex-direction: row; align-items: center; gap: 10px; padding: 0 14px 0 10px; border-radius: var(--r-card); background: var(--raise); }
 .card.connector .ico { width: 26px; height: 26px; border-radius: 9px; }
-.card.connector .lbl { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: var(--text-2); font-weight: 500; font-size: 13px; flex: 1; }
+.card.connector .lbl { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: var(--text-2); font-weight: 500; font-size: 14px; flex: 1; }
 .card.connector .dir-ico { color: var(--text-4); display: grid; }
 .card.connector .dir-ico svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .anote { margin-top: 4px; display: flex; gap: 9px; align-items: flex-start; padding: 9px 11px; border-radius: 14px; background: rgba(var(--ink), .05); font-size: 12.5px; line-height: 1.45; color: var(--text); }
