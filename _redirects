@@ -3,3 +3,22 @@
 # A Worker/zone layer fronts this Pages project, so _redirects host-based
 # rules (e.g. https://www.jfournier.net/* ...) never match — verified:
 # path rules fire, host rules don't. Keep host redirects in zone rules.
+
+# Shortlinks and common guesses (2026-12-14)
+/resume /resume.pdf 302
+/cv /resume.pdf 302
+/linkedin https://www.linkedin.com/in/jfournier555/ 302
+/github https://github.com/jfournier555 302
+/tools /#tools 302
+/playbooks /#playbooks 302
+/writing /articles/ 302
+/blog /articles/ 302
+/about /#background 302
+/contact /#elsewhere 302
+/scorecard /tools/renewal-scorecard/ 302
+/renewal /tools/renewal-scorecard/ 302
+/poc /tools/poc-scorecard/ 302
+/champion /tools/champion-departure-playbook/ 302
+/onboarding /tools/onboarding-playbook/ 302
+/expansion /tools/expansion-scorer/ 302
+/displacement /tools/displacement-scorer/ 302
